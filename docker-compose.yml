@@ -1,0 +1,10 @@
+# The database for local use only. The password is for this demo and nothing else.
+services:
+  postgres:
+    image: postgres:17.10
+    environment:
+      POSTGRES_DB: shop
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: Local_dev_only_123
+    ports:
+      - "55433:5432"

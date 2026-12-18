@@ -1,0 +1,48 @@
+{
+  "label": "stage1",
+  "requests": 1000000,
+  "connections": 200,
+  "noisyConnections": 0,
+  "seconds": 447.5,
+  "requestsPerSecond": 2234,
+  "ok": 1000000,
+  "failed": 0,
+  "statusCounts": {
+    "200": 949950,
+    "201": 50050
+  },
+  "connectionErrors": 0,
+  "all": {
+    "count": 1000000,
+    "p50": 59.7,
+    "p95": 253.5,
+    "p99": 338.4,
+    "max": 1071.5
+  },
+  "byKind": {
+    "top sellers": {
+      "count": 699982,
+      "p50": 63.8,
+      "p95": 241,
+      "p99": 319.2,
+      "max": 976.9
+    },
+    "product": {
+      "count": 249968,
+      "p50": 34.8,
+      "p95": 93.8,
+      "p99": 116.4,
+      "max": 746.4
+    },
+    "order": {
+      "count": 50050,
+      "p50": 244.9,
+      "p95": 357.7,
+      "p99": 395.6,
+      "max": 1071.5
+    }
+  },
+  "emailsSent": 50050,
+  "emailsDoneSecondsAfterTest": 0.0096024,
+  "noisy": null
+}
